@@ -1,0 +1,40 @@
+Title,Tradition,Source_Link,Recommended_Chunk_Unit,Recommended_Chunk_Size_Chars
+Bible - Old Testament / Hebrew Bible,Christianity / Judaism,https://www.gutenberg.org/ebooks/10,chapter,400
+Bible - New Testament,Christianity,https://www.gutenberg.org/ebooks/8300,chapter,400
+Qur'an,Islam,https://www.gutenberg.org/ebooks/2800,verse,300
+Hadith - Sahih al-Bukhari,Islam,https://sunnah.com/bukhari,hadith,250
+Hadith - Sahih Muslim,Islam,https://sunnah.com/muslim,hadith,250
+Talmud (selected tractates),Judaism,https://www.sefaria.org/texts/Talmud,section,500
+Mishnah,Judaism,https://www.sefaria.org/Mishnah,section,400
+Catechism of the Catholic Church,Christianity,https://www.vatican.va/archive/ENG0015/_INDEX.HTM,paragraph,300
+Bhagavad Gita,Hinduism,https://www.gutenberg.org/ebooks/2388,verse,250
+Upanishads,Hinduism,https://www.gutenberg.org/ebooks/16499,section,300
+Rig Veda,Hinduism,https://www.sacred-texts.com/hin/rigveda/,hymn,250
+Ramayana (abridged),Hinduism,https://www.sacred-texts.com/hin/rama/,section,400
+Mahabharata (selected),Hinduism,https://www.sacred-texts.com/hin/maha/,section,500
+Dhammapada,Buddhism,https://www.gutenberg.org/ebooks/2017,verse,200
+Pali Canon - Majjhima Nikaya,Buddhism,https://www.accesstoinsight.org/tipitaka/mn/index.html,sutta,500
+Pali Canon - Samyutta Nikaya,Buddhism,https://www.accesstoinsight.org/tipitaka/sn/index.html,sutta,500
+Lotus Sutra,Buddhism,https://www.sacred-texts.com/bud/lotus/,chapter,400
+Analects of Confucius,Confucianism,https://www.gutenberg.org/ebooks/3330,chapter,200
+Mencius,Confucianism,https://www.gutenberg.org/ebooks/10056,chapter,300
+Tao Te Ching,Taoism,https://www.gutenberg.org/ebooks/216,verse,150
+Zhuangzi (selected),Taoism,https://www.gutenberg.org/ebooks/7427,chapter,400
+Avesta (Gathas),Zoroastrianism,https://www.sacred-texts.com/zor/sbe04/index.htm,verse,250
+Guru Granth Sahib (selected),Sikhism,https://www.sikhnet.com/pages/guru-granth-sahib-english-translation,hymn,300
+Book of Mormon,Latter-day Saint movement,https://www.gutenberg.org/ebooks/17,verse,300
+Egyptian Book of the Dead,Ancient Egyptian,https://www.sacred-texts.com/egy/ebod/,section,300
+Popol Vuh,Mayan,https://www.gutenberg.org/ebooks/19019,section,400
+Plato - Republic,Philosophy (Classical),https://www.gutenberg.org/ebooks/1497,book,500
+Plato - Crito,Philosophy (Classical),https://www.gutenberg.org/ebooks/1657,section,300
+Plato - Phaedo,Philosophy (Classical),https://www.gutenberg.org/ebooks/1658,section,300
+Aristotle - Nicomachean Ethics,Philosophy (Classical),https://www.gutenberg.org/ebooks/8438,book,400
+Aristotle - Politics,Philosophy (Classical),https://www.gutenberg.org/ebooks/6762,book,400
+Epictetus - Enchiridion,Stoicism,https://www.gutenberg.org/ebooks/45109,section,200
+Epictetus - Discourses,Stoicism,https://www.gutenberg.org/ebooks/10661,book,400
+Marcus Aurelius - Meditations,Stoicism,https://www.gutenberg.org/ebooks/2680,book,300
+Seneca - Letters from a Stoic,Stoicism,https://www.gutenberg.org/ebooks/5662,letter,300
+Kant - Groundwork of the Metaphysics of Morals,Philosophy (Modern),https://www.gutenberg.org/ebooks/5682,section,400
+John Stuart Mill - Utilitarianism,Philosophy (Modern),https://www.gutenberg.org/ebooks/11224,chapter,300
+David Hume - Enquiry Concerning the Principles of Morals,Philosophy (Modern),https://www.gutenberg.org/ebooks/4320,section,400
+Nietzsche - Thus Spoke Zarathustra,Philosophy (Modern),https://www.gutenberg.org/ebooks/1998,chapter,400

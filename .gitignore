@@ -1,0 +1,8 @@
+qdrant_storage
+guide
+data_raw/*
+chunks/*
+embeddings/*
+venv
+
+__pycache__
